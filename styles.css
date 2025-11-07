@@ -1,0 +1,313 @@
+/* HP */
+@media screen and (max-width: 640px) {
+  .landingsection h1 {
+    font-size: 45px;
+    line-height: 80px;
+    text-align: center;
+  }
+
+  .landingsection img {
+    width: 10px;
+  }
+
+  .landingwrapper {
+    flex-direction: column;
+    align-items: center;
+    gap: 15px;
+    text-align: center;
+  }
+
+  .navbar {
+    flex-direction: column;
+    align-items: center;
+    gap: 10px;
+  }
+
+  .articles {
+    padding-inline: 20px;
+    gap: 20px;
+  }
+
+  .boxarticle {
+    max-width: 100%;
+    padding-inline: 15px;
+  }
+
+  .tagline p {
+    font-size: 25px;
+    line-height: 35px;
+  }
+}
+
+/* tAblet ygy */
+@media screen and (min-width: 641px) and (max-width: 1279px) {
+  .landingsection h1 {
+    font-size: 60px;
+  }
+
+  .landingsection img {
+    width: 10px;
+  }
+
+  .landingwrapper {
+    flex-wrap: wrap;
+    justify-content: center;
+  }
+
+  .boxarticle {
+    max-width: 45%;
+  }
+
+  .tagline {
+    font-size: 25px;
+  }
+}
+
+
+@font-face {
+  font-family: 'PP Neue Montreal';
+  src: url('fonts/ppneuemontreal-medium.ttf') format('ttf');
+  font-display: swap;
+}
+
+/* non media responsive (mksdnya selain itu) */
+
+body h1 {
+    margin: 0;
+}
+
+body {
+    background-color: rgb(24, 24, 26);
+    margin: 0;
+    padding: 0;
+}
+
+body::-webkit-scrollbar {
+    display: none;
+}
+
+/* navbar aojieakookokwkowaokaw */
+
+.navbar {
+    display: flex;
+    justify-content: left;
+    position: fixed;
+    background-color: transparent;
+    backdrop-filter: blur(10px);
+    min-width: 100vw;
+    z-index: 999;
+}
+
+.navbar a {
+    text-decoration: none;
+    color: aliceblue;
+    font-family: 'PP Neue Montreal';
+    font-weight: 500;
+}
+
+.navbar img {
+    width: 50px;
+}
+
+.navbarwrapper {
+    display: flex;
+    justify-content: left;
+    gap: 30px;
+    padding-left: 10px;
+    padding-top: 5px;
+}
+
+.navtexts {
+    display: flex;
+    text-align: center;
+    align-items: center;
+    gap: 30px;
+}
+
+/* landing */
+
+.landing {
+    display: flex;
+    justify-content: center;
+    flex-direction: column;
+    width: 100vw;
+    min-height: 100vh;
+    background-image: url(images/joshua2.jpg);
+    background-size: cover;
+    color: aliceblue;
+}
+
+.landingwrapper {
+    display: flex;
+    justify-content: center;
+    gap: 30px;
+    min-height: 200px;
+}
+
+.landingsection {
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+    min-height: 200px;
+    max-width: 350px;
+    row-gap: 35px;
+}
+
+.landingsection h1 {
+    font-family: 'Instrument Serif';
+    font-size: 80px;
+    margin: 0px;
+}
+
+.landingsection img {
+    border-radius: 15px;
+    width: 200px;
+}
+
+.description {
+    font-family: 'PP Neue Montreal';
+}
+
+.tagline {
+    font-size: 70px;
+    font-family: 'Instrument Serif';
+    line-height: 55px;
+    margin: 0;
+}
+
+.description {
+    line-height: 1;
+    margin: 0;
+}
+
+/* about akjokwowaokaw */
+
+.about {
+    height: 60vh;
+}
+
+.about h1 {
+    font-family: 'Instrument Serif';
+    font-size: 50px;
+    font-weight: 300;
+    color: aliceblue;
+}
+
+.about p {
+    font-family: 'PP Neue Montreal';
+    color: aliceblue;
+}
+
+.aboutsection1 {
+    display: flex;
+    justify-content: center;
+    padding-inline: 50px;
+    padding-block: 20px;
+    background-color: rgb(30, 35, 39);
+    min-height: 100vh;
+}
+
+.aboutcontainer {
+    display: flex;
+    padding: 30px;
+    gap: 5rem;
+}
+
+.about img {
+    width: 22vw;
+}
+
+/* article */
+
+.article {
+  position: relative;
+  min-width: 100vw;
+  min-height: 100vh;
+  background-size: cover;
+  background-position: center;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.article::before {
+  content: "";
+  position: absolute;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  background: rgba(0, 0, 0, 0.5); /* ubah 0.3 ke 0.5 klo mo lebih gelap */
+  z-index: 0;
+}
+
+.article * {
+  position: relative;
+  z-index: 1;
+}
+
+.articlewrapper {
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    padding: 50px;
+}
+
+.articlewrapper h1 {
+    font-family: 'Instrument Serif';
+    font-size: 80px;
+    color: #ffffff;
+}
+
+.articlewrapper p {
+    font-size: 20px;
+    font-family: 'PP Neue Montreal';
+    color: #ffffff;
+}
+
+.articlepic img {
+    border-radius: 25px;
+    max-width: 400px;
+}
+
+
+/* button */
+
+.button {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 10px;
+    background-color: #6168a3;
+    max-width: 125px;
+    border-radius: 30px;
+    margin-top: 20px;
+    margin-bottom: 20px;
+    padding-inline: 25px;
+    border: solid;
+    border-color: #6168a3;
+    border-width: 2.5px;
+    transition: background-color 0.2s ease, color 0.2s ease;
+    text-decoration: none;
+    color: #ffffff;
+}
+
+.button:hover {
+    background-color: rgb(27, 27, 29);
+    color: #6168a3;
+}
+
+.button p {
+    font-size: 16px;
+    font-weight: 400;
+}
+
+/* article classificator */
+
+footer {
+    margin-block: 50px;
+    font-family: 'Poppins';
+    display: flex;
+    color: #ffffff;
+    justify-content: center;
+}
